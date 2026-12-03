@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T05:38:53.048814+00:00",
-  "recommendation": "neutral",
-  "recommendation_score": 0,
-  "reason": "No strong signal either way. Monitor daily and buy if prices drop below your target.",
+  "generated_at": "2026-12-03T10:04:35.942400+00:00",
+  "recommendation": "wait",
+  "recommendation_score": -2,
+  "reason": "Oil prices are falling. Flight prices may follow. Consider waiting 2-4 weeks.",
   "best_month": "july",
   "month_savings": 500,
-  "oil_month_change_pct": 0,
-  "oil_week_change_pct": 0,
+  "oil_month_change_pct": -17.9,
+  "oil_week_change_pct": -3.07,
   "sentiment_signal": "neutral",
   "signals": {
     "business_june": {
