@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T10:04:35.942400+00:00",
+  "generated_at": "2026-12-04T16:49:52.296573+00:00",
   "recommendation": "wait",
   "recommendation_score": -2,
   "reason": "Oil prices are falling. Flight prices may follow. Consider waiting 2-4 weeks.",
   "best_month": "july",
   "month_savings": 500,
-  "oil_month_change_pct": -17.9,
-  "oil_week_change_pct": -3.07,
+  "oil_month_change_pct": -21.6,
+  "oil_week_change_pct": -5.92,
   "sentiment_signal": "neutral",
   "signals": {
     "business_june": {
