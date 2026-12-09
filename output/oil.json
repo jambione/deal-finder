@@ -1,14 +1,10 @@
 {
-  "fetched_at": "2026-12-08T20:13:10.460161+00:00",
-  "current_price": 82.78,
-  "week_change_pct": -5.92,
-  "month_change_pct": -21.6,
-  "year_change_pct": 39.17,
+  "fetched_at": "2026-12-09T23:18:37.226366+00:00",
+  "current_price": 85.35,
+  "week_change_pct": 3.1,
+  "month_change_pct": -11.07,
+  "year_change_pct": 46.4,
   "history": [
-    {
-      "date": "2025-12-05",
-      "price": 59.48
-    },
     {
       "date": "2025-12-12",
       "price": 58.3
@@ -212,6 +208,10 @@
     {
       "date": "2026-11-27",
       "price": 82.78
+    },
+    {
+      "date": "2026-12-04",
+      "price": 85.35
     }
   ]
 }
