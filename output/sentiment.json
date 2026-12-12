@@ -1,7 +1,16 @@
 {
-  "fetched_at": "2026-12-11T01:23:19.054944+00:00",
-  "score": 0.0,
+  "fetched_at": "2026-12-12T01:21:43.902677+00:00",
+  "score": -0.067,
   "signal": "neutral",
-  "headline_count": 33,
-  "top_headlines": []
+  "headline_count": 30,
+  "top_headlines": [
+    {
+      "headline": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
+      "score": -1
+    },
+    {
+      "headline": "US Stocks Rally After Thursday\u2019s Rout as Oil Falls, Tech Gains",
+      "score": -1
+    }
+  ]
 }
