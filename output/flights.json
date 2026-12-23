@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:43:51.894353+00:00",
+  "generated_at": "2026-12-23T15:40:32.218416+00:00",
   "flights": [
     {
       "origin": "JFK",
@@ -12,7 +12,7 @@
       "duration_min": 760,
       "outbound_date": "2027-06-14",
       "return_date": "2027-06-26",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "JFK",
@@ -20,12 +20,12 @@
       "route_label": "JFK \u2192 Milan Malpensa",
       "cabin": "premium_economy",
       "month": "june",
-      "price": 1270,
+      "price": 1210,
       "airline": "JetBlue",
       "duration_min": 931,
-      "outbound_date": "2027-06-14",
-      "return_date": "2027-06-26",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "outbound_date": "2027-06-07",
+      "return_date": "2027-06-19",
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "JFK",
@@ -33,12 +33,12 @@
       "route_label": "JFK \u2192 Milan Malpensa",
       "cabin": "business",
       "month": "july",
-      "price": 2509,
+      "price": 2609,
       "airline": "Air Serbia",
       "duration_min": 750,
       "outbound_date": "2027-07-20",
       "return_date": "2027-08-01",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "JFK",
@@ -46,12 +46,12 @@
       "route_label": "JFK \u2192 Milan Malpensa",
       "cabin": "premium_economy",
       "month": "july",
-      "price": 1260,
+      "price": 1240,
       "airline": "JetBlue",
       "duration_min": 940,
       "outbound_date": "2027-07-13",
       "return_date": "2027-07-25",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "JFK",
@@ -59,12 +59,12 @@
       "route_label": "JFK \u2192 Milan Linate",
       "cabin": "business",
       "month": "june",
-      "price": 3660,
-      "airline": "Condor",
-      "duration_min": 700,
+      "price": 3730,
+      "airline": "JetBlue",
+      "duration_min": 871,
       "outbound_date": "2027-06-14",
       "return_date": "2027-06-26",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "JFK",
@@ -77,7 +77,7 @@
       "duration_min": 700,
       "outbound_date": "2027-06-14",
       "return_date": "2027-06-26",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "JFK",
@@ -85,12 +85,12 @@
       "route_label": "JFK \u2192 Milan Linate",
       "cabin": "business",
       "month": "july",
-      "price": 3540,
-      "airline": "Condor",
-      "duration_min": 700,
+      "price": 3345,
+      "airline": "Scandinavian Airlines",
+      "duration_min": 2210,
       "outbound_date": "2027-07-13",
       "return_date": "2027-07-25",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "JFK",
@@ -103,7 +103,7 @@
       "duration_min": 645,
       "outbound_date": "2027-07-06",
       "return_date": "2027-07-18",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "EWR",
@@ -111,12 +111,12 @@
       "route_label": "EWR \u2192 Milan Malpensa",
       "cabin": "business",
       "month": "june",
-      "price": 3340,
+      "price": 3546,
       "airline": "Scandinavian Airlines",
       "duration_min": 695,
       "outbound_date": "2027-06-21",
       "return_date": "2027-07-03",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "EWR",
@@ -124,12 +124,12 @@
       "route_label": "EWR \u2192 Milan Malpensa",
       "cabin": "premium_economy",
       "month": "june",
-      "price": 1430,
+      "price": 1431,
       "airline": "Tap Air Portugal",
       "duration_min": 690,
       "outbound_date": "2027-06-07",
       "return_date": "2027-06-19",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "EWR",
@@ -137,12 +137,12 @@
       "route_label": "EWR \u2192 Milan Malpensa",
       "cabin": "business",
       "month": "july",
-      "price": 3104,
-      "airline": "Scandinavian Airlines",
-      "duration_min": 695,
-      "outbound_date": "2027-07-13",
-      "return_date": "2027-07-25",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "price": 3167,
+      "airline": "Tap Air Portugal",
+      "duration_min": 690,
+      "outbound_date": "2027-07-06",
+      "return_date": "2027-07-18",
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     },
     {
       "origin": "EWR",
@@ -150,12 +150,12 @@
       "route_label": "EWR \u2192 Milan Malpensa",
       "cabin": "premium_economy",
       "month": "july",
-      "price": 1355,
+      "price": 1356,
       "airline": "Tap Air Portugal",
       "duration_min": 690,
       "outbound_date": "2027-07-13",
       "return_date": "2027-07-25",
-      "fetched_at": "2026-12-22T15:43:51.894369+00:00"
+      "fetched_at": "2026-12-23T15:40:32.218439+00:00"
     }
   ]
 }
