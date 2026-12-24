@@ -3778,5 +3778,125 @@
     "price": 1356,
     "airline": "Tap Air Portugal",
     "oil_price": 82.89
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "MXP",
+    "cabin": "business",
+    "month": "june",
+    "price": 2509,
+    "airline": "Air Serbia",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "MXP",
+    "cabin": "premium_economy",
+    "month": "june",
+    "price": 1210,
+    "airline": "JetBlue",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "MXP",
+    "cabin": "business",
+    "month": "july",
+    "price": 2609,
+    "airline": "Air Serbia",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "MXP",
+    "cabin": "premium_economy",
+    "month": "july",
+    "price": 1240,
+    "airline": "JetBlue",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "LIN",
+    "cabin": "business",
+    "month": "june",
+    "price": 3730,
+    "airline": "JetBlue",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "LIN",
+    "cabin": "premium_economy",
+    "month": "june",
+    "price": 1310,
+    "airline": "Condor",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "LIN",
+    "cabin": "business",
+    "month": "july",
+    "price": 3530,
+    "airline": "Condor",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "JFK",
+    "dest": "LIN",
+    "cabin": "premium_economy",
+    "month": "july",
+    "price": 1841,
+    "airline": "ITA",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "EWR",
+    "dest": "MXP",
+    "cabin": "business",
+    "month": "june",
+    "price": 3546,
+    "airline": "Scandinavian Airlines",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "EWR",
+    "dest": "MXP",
+    "cabin": "premium_economy",
+    "month": "june",
+    "price": 1431,
+    "airline": "Tap Air Portugal",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "EWR",
+    "dest": "MXP",
+    "cabin": "business",
+    "month": "july",
+    "price": 3167,
+    "airline": "Tap Air Portugal",
+    "oil_price": 80.87
+  },
+  {
+    "date": "2026-12-24",
+    "origin": "EWR",
+    "dest": "MXP",
+    "cabin": "premium_economy",
+    "month": "july",
+    "price": 1356,
+    "airline": "Tap Air Portugal",
+    "oil_price": 80.87
   }
 ]
