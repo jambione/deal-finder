@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-24T15:39:42.987268+00:00",
+  "generated_at": "2026-12-25T15:40:46.234140+00:00",
   "recommendation": "neutral",
   "recommendation_score": -1,
   "reason": "No strong signal either way. Monitor daily and buy if prices drop below your target.",
   "best_month": "july",
-  "month_savings": 379,
+  "month_savings": 416,
   "oil_month_change_pct": -8.09,
   "oil_week_change_pct": -2.44,
   "sentiment_signal": "neutral",
   "signals": {
     "business_june": {
-      "current_price": 3546,
-      "avg_30d": 3316.0,
-      "trend_30d_pct": 27.5,
-      "vs_avg_pct": 6.9
+      "current_price": 3582,
+      "avg_30d": 3320.0,
+      "trend_30d_pct": 28.8,
+      "vs_avg_pct": 7.9
     },
     "business_july": {
-      "current_price": 3167,
-      "avg_30d": 3058.0,
+      "current_price": 3166,
+      "avg_30d": 3063.0,
       "trend_30d_pct": 11.6,
-      "vs_avg_pct": 3.6
+      "vs_avg_pct": 3.4
     },
     "premium_economy_june": {
-      "current_price": 1431,
-      "avg_30d": 1326.0,
-      "trend_30d_pct": 18.3,
+      "current_price": 1430,
+      "avg_30d": 1325.0,
+      "trend_30d_pct": 18.2,
       "vs_avg_pct": 7.9
     },
     "premium_economy_july": {
-      "current_price": 1356,
-      "avg_30d": 1418.0,
+      "current_price": 1355,
+      "avg_30d": 1432.0,
       "trend_30d_pct": 10.2,
-      "vs_avg_pct": -4.4
+      "vs_avg_pct": -5.4
     }
   },
-  "days_of_history": 35
+  "days_of_history": 36
 }
