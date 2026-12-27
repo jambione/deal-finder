@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:52:07.391128+00:00",
+  "generated_at": "2026-12-27T15:17:39.373953+00:00",
   "recommendation": "neutral",
   "recommendation_score": -1,
   "reason": "No strong signal either way. Monitor daily and buy if prices drop below your target.",
@@ -11,28 +11,28 @@
   "signals": {
     "business_june": {
       "current_price": 3546,
-      "avg_30d": 3322.0,
-      "trend_30d_pct": 27.6,
-      "vs_avg_pct": 6.7
+      "avg_30d": 3313.0,
+      "trend_30d_pct": 29.6,
+      "vs_avg_pct": 7.0
     },
     "business_july": {
       "current_price": 3167,
-      "avg_30d": 3067.0,
-      "trend_30d_pct": 11.6,
-      "vs_avg_pct": 3.3
+      "avg_30d": 3073.0,
+      "trend_30d_pct": 15.8,
+      "vs_avg_pct": 3.1
     },
     "premium_economy_june": {
       "current_price": 1431,
-      "avg_30d": 1326.0,
+      "avg_30d": 1327.0,
       "trend_30d_pct": 18.3,
-      "vs_avg_pct": 7.9
+      "vs_avg_pct": 7.8
     },
     "premium_economy_july": {
       "current_price": 1356,
-      "avg_30d": 1446.0,
+      "avg_30d": 1459.0,
       "trend_30d_pct": 10.2,
-      "vs_avg_pct": -6.2
+      "vs_avg_pct": -7.1
     }
   },
-  "days_of_history": 37
+  "days_of_history": 38
 }
