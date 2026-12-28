@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-27T15:17:39.373953+00:00",
-  "recommendation": "neutral",
-  "recommendation_score": -1,
-  "reason": "No strong signal either way. Monitor daily and buy if prices drop below your target.",
+  "generated_at": "2026-12-28T18:55:05.405187+00:00",
+  "recommendation": "wait",
+  "recommendation_score": -2,
+  "reason": "Oil prices are falling. Flight prices may follow. Consider waiting 2-4 weeks.",
   "best_month": "july",
-  "month_savings": 379,
+  "month_savings": 173,
   "oil_month_change_pct": -8.09,
   "oil_week_change_pct": -2.44,
   "sentiment_signal": "neutral",
   "signals": {
     "business_june": {
-      "current_price": 3546,
-      "avg_30d": 3313.0,
-      "trend_30d_pct": 29.6,
-      "vs_avg_pct": 7.0
+      "current_price": 3340,
+      "avg_30d": 3293.0,
+      "trend_30d_pct": 22.1,
+      "vs_avg_pct": 1.4
     },
     "business_july": {
       "current_price": 3167,
-      "avg_30d": 3073.0,
+      "avg_30d": 3083.0,
       "trend_30d_pct": 15.8,
-      "vs_avg_pct": 3.1
+      "vs_avg_pct": 2.7
     },
     "premium_economy_june": {
       "current_price": 1431,
-      "avg_30d": 1327.0,
+      "avg_30d": 1328.0,
       "trend_30d_pct": 18.3,
       "vs_avg_pct": 7.8
     },
     "premium_economy_july": {
       "current_price": 1356,
-      "avg_30d": 1459.0,
+      "avg_30d": 1473.0,
       "trend_30d_pct": 10.2,
-      "vs_avg_pct": -7.1
+      "vs_avg_pct": -7.9
     }
   },
-  "days_of_history": 38
+  "days_of_history": 39
 }
