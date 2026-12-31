@@ -1,7 +1,12 @@
 {
-  "fetched_at": "2026-12-30T15:57:28.787104+00:00",
-  "score": 0.0,
+  "fetched_at": "2026-12-31T16:13:37.688935+00:00",
+  "score": 0.032,
   "signal": "neutral",
   "headline_count": 31,
-  "top_headlines": []
+  "top_headlines": [
+    {
+      "headline": "Oil rises as Trump considers new strikes on Iran",
+      "score": 1
+    }
+  ]
 }
