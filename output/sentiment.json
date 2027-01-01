@@ -1,12 +1,20 @@
 {
-  "fetched_at": "2026-12-31T16:13:37.688935+00:00",
-  "score": 0.032,
+  "fetched_at": "2027-01-01T16:31:26.548137+00:00",
+  "score": 0.034,
   "signal": "neutral",
-  "headline_count": 31,
+  "headline_count": 29,
   "top_headlines": [
     {
-      "headline": "Oil rises as Trump considers new strikes on Iran",
+      "headline": "Stocks Slide as Oil Surges on Fresh War Worries",
       "score": 1
+    },
+    {
+      "headline": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
+      "score": 1
+    },
+    {
+      "headline": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
+      "score": -1
     }
   ]
 }
