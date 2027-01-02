@@ -1,20 +1,7 @@
 {
-  "fetched_at": "2027-01-01T16:31:26.548137+00:00",
-  "score": 0.034,
+  "fetched_at": "2027-01-02T15:14:48.879598+00:00",
+  "score": 0.0,
   "signal": "neutral",
   "headline_count": 29,
-  "top_headlines": [
-    {
-      "headline": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "score": 1
-    },
-    {
-      "headline": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
-      "score": 1
-    },
-    {
-      "headline": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
-      "score": -1
-    }
-  ]
+  "top_headlines": []
 }
